@@ -1,0 +1,17 @@
+{
+  "repos": 7,
+  "contributed": 7,
+  "stars": 7,
+  "commits": 1241,
+  "followers": 0,
+  "additions": 620284,
+  "deletions": 319016,
+  "about": {
+    "gasp": "Port of UE5's GASP to Roblox",
+    "killcam": "\"KILLCAM\" on Roblox",
+    "tiktok-streak": "Keep your TikTok streaks alive automatically. Free, open-source, and built with Rust for Windows, macOS, Linux, and Docker.",
+    "wangwavy": "My GitHub profile, with a stats card that updates itself every day",
+    "wangwavy.github.io": "My portfolio, built like a terminal. Type or tap a command to see my projects, skills and experience"
+  },
+  "updated": "2027-01-01 21:52 UTC"
+}
